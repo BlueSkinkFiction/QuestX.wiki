@@ -22,6 +22,7 @@ TAKE MY <garment> OFF [b]
 REMOVE <character>'s <garment>
 TAKE OFF <character>'s <garment>
 TAKE <character>'s <garment> OFF
+REMOVE <garment> FROM <character>
 UNDRESS <character>
 ```
 
