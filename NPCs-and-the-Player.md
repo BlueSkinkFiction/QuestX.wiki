@@ -107,8 +107,76 @@ Set `hasHugeCock` to true to give an NPC a huge cock (must have "cock" bodypart)
 
 
 
+### Customising NPCs (agreement)
 
-### Customising  NPCs (non-descriptive)
+These control whether the NPC is willing to do as the player asks. This is a feature of standard Quest 6, but there is more to it here. Each function should return `true` if the character is willing to follow the instruction and `false` otherwise. If it returns `false` it must also give a message indicating refusal.
+
+Will the character remove the given garment?
+```
+  getAgreementRemove = function(obj) {
+    const agreement = this.getWillingToRemove(obj);
+    if (agreement === erotica.HAPPY) {
+      msg("'Sure thing!'");
+      return true;
+    }
+    if (agreement === erotica.RELUCTANT) {
+      msg("'I guess...'");
+      return true;
+    }
+    msg("'No way!'");
+    return false;
+  }
+```
+Will the character remove the given garment from another character? This character will always agree!
+```
+  res.getAgreementRemoveOther = function(garment, target, targetWilling, targetNoChoice) {
+    return true;
+  }
+```
+Will the character go in the given direction? This version has the character always agree unless they are undressed; most characters will not be so compliant...
+```
+  res.getAgreementGo = function(dir) {
+    const agreement = this.getWillingToGo(dir);
+    if (agreement === erotica.HAPPY) {
+      msg("'Sure thing!'");
+      return true;
+    }
+    if (agreement === erotica.RELUCTANT) {
+      msg("'I guess...'");
+      return true;
+    }
+    msg("'No way am I going out there like this!'");
+    return false;
+  }
+```
+
+### Customising NPCs (responses)
+
+How does the character respond when things happen to them?
+
+Response when a garment is removed by another character, and this character can do nothing to stop it (tied up or whatever):
+```
+  respondToUndressNoChoice = function(char, garment) {
+    msg(nounVerb(char, "rip", true) + " " + garment.byname({article:DEFINITE}) + " off " + this.byname({article:DEFINITE}) + ".");
+  }
+```
+Response when a garment is removed by another character, and this character is okay with that:
+```
+  respondToUndressWilling = function(char, garment) {
+    msg(nounVerb(char, "pull", true) + " " + garment.byname({article:DEFINITE}) + " off " + this.byname({article:DEFINITE}) + ".");
+  }
+```
+Response when another character tries to remove a garment from this character, and this character prevents it:
+```
+  respondToUndressRefusal = function(char, garment) {
+    msg(nounVerb(char, "try", true) + " to pull " + garment.byname({article:DEFINITE}) + " off " + this.byname({article:DEFINITE}) + ", but " + this.byname({article:DEFINITE}) + " is having none of it.");
+  }
+```
+
+
+
+
+### Customising  NPCs (other)
 
 You can override `getIntimateRating` to have an erotic actor have a fetish for a body part. Have it return a number for a recognised body part, or false for anything else. This NPC will find kissing his feet especially arousing.
 
