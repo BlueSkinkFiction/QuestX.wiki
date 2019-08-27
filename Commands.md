@@ -1,4 +1,4 @@
-QuestX gives player some new commands. All should be capable of being prefixed by an NPC name to use as a command.
+QuestX gives player some new commands. All should be capable of being prefixed by an NPC name to use as a command, so you can do MARY, LIE DOWN as well as LIE DOWN, for example.
 
 Postures
 
@@ -7,7 +7,7 @@ Postures
 (BEND OVER|STRADLE) <furniture>
 ```
 
-Interacting
+Interacting with bodyparts (under development)
 
 ```
 (GROPE|FINGER|LICK|KISS|SMACK|SUCK) <character>'s (LEFT|RIGHT)? <bodypart>
