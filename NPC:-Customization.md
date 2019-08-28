@@ -29,27 +29,6 @@ Some values will change over the course of the game. These range from 0 to 100, 
 To determine how aroused a character is, use the `getArousal` function. By default, this accesses the `arousal` attribute so to change arousal, just modify that. Alternatively, give your own `getArousal` function.
 
 
-### Attraction
-
-To determine how attracted an NPC is to another, call the `attractionTo` function, with the target as a parameter.
-
-To control the attraction, you can either use a number of track it, or a function. You can mix and match, and have an NPC use a number for some targets and a function for others. For functions, give the NPC a function called "attraction_" plus the name of the target, and have it return the number. What you do beyond that is up to you.
-
-The simpler method is to track it with a number. Just use `modifyAttraction` whenever it changes, with the target and amount (which can be negative) as parameters.
-
-The attraction defaults to zero, but you can add an `instantAttraction` function to give a base attraction; this will be called the first time the attraction is used.
-
-A simple example of `instantAttraction` for an NPC attracted to men, and not attracted to women:
-
-```
-  instantAttraction = function(target) {
-    this["attraction_" + target.name] = target.isFemale ? -50 : 50;
-  }
-```
-
-This can easily be modified to have an NPC more attracted to guys with big dicks and blond hair or whatever.
-
-That said, to have an NPC feel an attraction to a certain right from the start, the easiest way is to call `modifyAttraction` for that target in the `setup` function.
 
 
 ### Other
