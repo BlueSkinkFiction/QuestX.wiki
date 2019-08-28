@@ -14,7 +14,7 @@ Interacting with bodyparts (under development)
 (GROPE|FINGER|LICK|KISS|SMACK|SUCK) MY (LEFT|RIGHT)? <bodypart>
 ```
 
-Clothing (the first two are in the vanilla Quest 6, the rest are under development)
+Clothing (the first two are in the vanilla Quest 6)
 
 ```
 TAKE OFF MY <garment> [b]
@@ -30,5 +30,11 @@ Others (to do)
 ```
 CHAIN <character>
 CHAIN <character> TO <device>
+PUT <sextoy> IN <character>
+PUT <sextoy> IN <character>'s <bodypart>
+JERK OFF
+JERK OFF <character>
+SUCK OFF <character>
+
 ```
 Note that several commands use 's. **This is not optional**, as Quest uses 's to separate the different terms. This means you may run into problems with items that have 's is their name. And it is not going to translate into other languages, sorry about that.
