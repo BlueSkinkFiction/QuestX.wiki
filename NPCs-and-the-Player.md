@@ -81,3 +81,13 @@ createItem("mouth", BODY_PART(3, false, /mouth|lips?/), {
 
 There are other options too, but it gets complicated...
 
+
+### Other attributes
+
+A Boolean, `isFemale`, determines gender. It is set when the template is called. It is used by some internal functions, but these can be overriden for unconventional genders. Similar two integers, `attactedToMen` and `attactedToWomen` give a starting point for attraction, but the functions that use them can be overriden. These two default to 4, and can range from 0 (phobic) to 5 (obsessive), with 2 being indifference.
+
+The `appearance` attribute is also an integer, and can range from 0, pig ugly, to 4, plain, up to 10, swimwear model. Defaults to 7.
+
+
+
+
