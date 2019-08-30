@@ -19,7 +19,7 @@ The layers are:
 10 - overcoat
 ```
 
-For convenience, you can use these templates, which all inherit from WEARABLE. Some take a parameter to allow some variation (and for a dress, you need to specify the slots).
+For convenience, you can use these templates, which all inherit from WEARABLE (or use the [wardrobe](https://github.com/BlueSkinkFiction/QuestX/wiki/Wardrobe)). Some take a parameter to allow some variation (and for a dress, you need to specify the slots).
 
 ```
 Swimwear
