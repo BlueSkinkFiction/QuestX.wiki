@@ -1,0 +1,118 @@
+The wardrobe.js file offers a quick way to create clothing.
+
+### createGarment
+
+The primary function is erotica.createGarment, which should be sent the prototype, the name of the location the garment should be created at (if that is an NPC, it will be set to be worn), and some other options. The garment is returned.
+
+So, for example, to give the NPC Joanna a red tee-shirt, we can do:
+
+```
+const garment = erotica.createGarment("teeshirt_black", "Joanna", "red")
+```
+
+By default, the word "black" in the prototype is replaced by a color, which, if a string list, is picked at random. If color is omitted then a random color is picked from a default list for that garment (the "colors" attribute). That behavior can be modified for any garment with a `variFunc` attribute (currently only swimsuit_yellow_panel and teeshirt_black_with_logo), which takes the color and any other options, so could add logos or whatever.
+
+### Swimwear
+
+You can use the following functions to create random swimwear. To give swimwear to a character, say Joanna:
+
+```
+erotica.createSwimwear("Joanna")
+```
+
+The function will use "isFemale" to decide whether to give the character male of female swimwear. For added variation, try:
+
+```
+erotica.createSwimwear("Joanna", true)
+```
+
+This will give a chance of the character wearing something over the top, such as a tee-shirt.
+
+If the gender of the character is not so simple, or you are creating swimwear for a location, not a character, use these:
+
+```
+erotica.createBikini("lounge")
+erotica.createSwimwearF("lounge")         // 65% bikini, 35% swimsuit
+erotica.createSwimwearF("Joanna", true)   // 65% bikini, 35% swimsuit; ca. 20% chance of tee-shirt/skirt/shorts too
+erotica.createSwimwearM("lounge")
+erotica.createSwimwearM("Clive", true)   // 15% chance of tee-shirt too
+```
+
+None of these functions return anything.
+
+
+### Prototypes
+
+Item marked with an asterisk can be various colors.
+
+```
+- Footwear
+boots_ankle
+boots_calf
+boots_thigh
+heels
+
+- Underwear
+thong_black*
+thong_fuckme_black*
+thong_loveheart
+bra*
+
+- Casual wear
+teeshirt_black*
+teeshirt_black_with_logo*
+teeshirt_slut_black*
+teeshirt_ripped*
+skirt_floral
+skirt_black*
+denim_skirt
+daisy_dukes
+mini_skirt*
+micro_skirt*
+croptop_black*
+
+- Dresses
+dress_strapless*
+dress_micro*
+dress_short*
+dress_side*
+dress_split*
+dress_goth
+dress_pvc_red
+dress_mesh
+dress_gauze
+maid_outfit
+
+- Swimwear
+posing_pouch*
+shorts_black*
+briefs_black_m*
+swimsuit_black_scooped*
+thong_black_sw*
+swimsuit_black*
+swimsuit_yellow_panel*
+halter_black*
+bandeau_black*
+briefs_black*
+sling_black*
+halter_minimal_black*
+halter_us
+briefs_us
+
+- Leatherwear
+leather_corset
+leather_belt_skirt
+leather_collar
+leather_thong
+leather_halter
+leather_dress
+leather_mini_skirt
+
+- Miscellany...
+handcuffs
+loin_cloth
+tassels
+thong_sequined
+halter_leopard
+
+
