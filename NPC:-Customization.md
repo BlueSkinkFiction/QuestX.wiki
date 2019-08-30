@@ -2,6 +2,10 @@
 ### Descriptive
 
 A good author will want distinctive characters, right? So there are a lot of ways to customize an NPC. We will start with descriptions.
+
+NPCs can be given an "appearance" attribute, from 0 to 10, with 4 being somewhat plain, and 7 the default. This will determine how other NPCs are attracted to them.
+
+NPCs can be given a size attribute, also from 0 to 10, with 3 being a typical woman, 7 a typical man. This can be used to determine if an NPC can get into certain garments.
     
 You can override `getDefaultBodyPartAdjective` to give the character a default description for all bodyparts (say "green" for a sexy green alien, like Gamora). The player might then see "You kiss her green arm."
 
