@@ -85,3 +85,7 @@ It is natural to refer to a bikini as a single item, but also as two different i
 ```
 createBikiniEnsemble(halter, briefs)
 ```
+
+The halter's description needs to go into `examineThis` rather than `examine`, whilst a description for the whole bikini should be in `examineBikini`. You can also give the halter a `bikiniAlias` attribute.
+
+The player should be able to examine, get and drop the bikini as a set, and they should appear as one thing in descriptions.
