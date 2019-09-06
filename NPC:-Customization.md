@@ -22,7 +22,20 @@ You can override `bodyPartAdjectives` (a dictionary, not a function, note) to gi
 
 Now the player might see "You kiss her tattooed lower back."
 
-Set `hasHugeBoobs` to true to give an NPC huge boobs (must have "tit" bodypart). Set `hasHugeCock` to true to give an NPC a huge cock (must have "cock" bodypart). Hey, it's framework for adult games, what were you expecting?
+Various other attributes. Most are not used, but are set by the random NPC generator, so may get used at some point.
+
+attribute|type|comment
+---|---|---
+eyeColor|string|
+hairColor|string|
+hairLength|int|From 0 to 10
+skinTone|string|optional
+size|int|From 0 to 10
+appearance|int|From 0 to 10
+cock|int|From 1 to 5
+bust|int|From 1 to 5
+hasHugeBoobs|boolean|optional
+hasHugeCock|boolean|optional
 
 
 
