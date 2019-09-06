@@ -78,14 +78,3 @@ Note that pairs stay together; a pair of shoes in one object. If you take off a 
 
 You can give a garment a `getRevealing` function, returning a value from 0 to 5, if it is revealing (such as a mesh shirt). 5 is the same as not wearing it at all, whilst 0 is probably not significant. This could change dynamically, say depending on how wet the character is. Currently this is only used when determining the nudity rating with `getExposure`.
 
-
-### Bikinis
-
-It is natural to refer to a bikini as a single item, but also as two different items. Use the `createBikiniEnsemble` function to link the two parts. This will hide the briefs, and have the halter pretend to be the complete bikini when they are together.
-```
-createBikiniEnsemble(halter, briefs)
-```
-
-The halter's description needs to go into `examineThis` rather than `examine`, whilst a description for the whole bikini should be in `examineBikini`. You can also give the halter a `bikiniAlias` attribute.
-
-The player should be able to examine, get and drop the bikini as a set, and they should appear as one thing in descriptions.
