@@ -1,27 +1,32 @@
-Every NPC should response in their own way.
+Every NPC should response in their own way. Generally what you see in the examples are the defaults.
 
-Response when a garment is removed by another character, and this character can do nothing to stop it (tied up or whatever):
+### Having garment removed
+
+Response when a garment is removed by another character, how does this character respond?
 
 ```
-  respondToUndressNoChoice = function(char, garment) {
-    msg(nounVerb(char, "rip", true) + " " + garment.byname({article:DEFINITE}) + " off " + this.byname({article:DEFINITE}) + ".");
+  // character has no choice, but is still okay with it
+  res.respondToUndressNoChoiceHappy = function(char, garment) {
+    this.arousal += 5
+    return "{nv:char:rip:true} {nm:garment:the} off {nm:target:the}."
+  }
+
+  // character has no choice, and is not happy about it
+  res.respondToUndressNoChoiceUnhappy = function(char, garment) {
+    this.modifyAttactionTo(char, -15)
+    return "{nv:char:rip:true} {nm:garment:the} off {nm:target:the}."
+  }
+
+  // character could stop it, but chooses not to
+  res.respondToUndressWilling = function(char, garment) {
+    this.arousal += 5
+    return "{nv:char:pull:true} {nm:garment:the} off {nm:target:the}."
+  }
+
+  // character stops it
+  res.respondToUndressRefusal = function(char, garment) {
+    this.modifyAttactionTo(char, -5)
+    return "{nv:char:try:true} to pull {nm:garment:the} off {nm:target:the}, but {nm:target:the} is having none of it."
   }
 ```
-
-Response when a garment is removed by another character, and this character is okay with that:
-
-```
-  respondToUndressWilling = function(char, garment) {
-    msg(nounVerb(char, "pull", true) + " " + garment.byname({article:DEFINITE}) + " off " + this.byname({article:DEFINITE}) + ".");
-  }
-```
-
-Response when another character tries to remove a garment from this character, and this character prevents it:
-
-```
-  respondToUndressRefusal = function(char, garment) {
-    msg(nounVerb(char, "try", true) + " to pull " + garment.byname({article:DEFINITE}) + " off " + this.byname({article:DEFINITE}) + ", but " + this.byname({article:DEFINITE}) + " is having none of it.");
-  }
-```
-
 
