@@ -1,4 +1,4 @@
-What is an adult story without characters undressing?
+What is an adult story without characters undressing? Actually, I might have gone over board on this side, but it is pretty comprehensive.
 
 Garments are created as normal, but you must use the following slots:
 
@@ -74,7 +74,10 @@ createItem("vest", MADE_OF(materials.cloth), VEST_TOP(),
 );
 ```
 
-Note that pairs stay together; a pair of shoes in one object. If you take off a shoe, they both come off. 
+Note that pairs stay together; a pair of shoes is one object. If you take off a shoe, they both come off. 
 
 You can give a garment a `getRevealing` function, returning a value from 0 to 5, if it is revealing (such as a mesh shirt). 5 is the same as not wearing it at all, whilst 0 is probably not significant. This could change dynamically, say depending on how wet the character is. Currently this is only used when determining the nudity rating with `getExposure`.
 
+Pants, panties, boxers, briefs and thongs can all be pulled down around he ankles. Swimsuits can be pulled down to the waist, and then the ankles.
+
+You can flag a skirt as "wrapSkirt" (i.e., set that attribute to true) to indicate it unfastens completely down one side. You can flag briefs as "sideTie". A halter can be given a "fastenVerb", either "fasten" or "tie", can be flagged fastenFront, and have "fastenStyle" set to "strapless", "halter" or "bra" (default). This will determine if the item can be fully removed when tied up.
