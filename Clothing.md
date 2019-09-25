@@ -81,3 +81,14 @@ You can give a garment a `getRevealing` function, returning a value from 0 to 5,
 Pants, panties, boxers, briefs and thongs can all be pulled down around he ankles. Swimsuits can be pulled down to the waist, and then the ankles. Vast-tops, tee-shirts and buttoned shirts can be pulled up around the neck, and skirts around the waist.
 
 You can flag a skirt as "wrapSkirt" (i.e., set that attribute to true) to indicate it unfastens completely down one side. You can flag briefs as "sideTie". A halter can be given a "fastenVerb", either "fasten" or "tie", can be flagged fastenFront, and have "fastenStyle" set to "strapless", "halter" or "bra" (default). This will determine if the item can be fully removed when tied up.
+
+Items have a "strength" attribute that determines how easily they can be ripped off.
+
+```
+1: easily, a shirt maybe
+2: tough, like cords of a bikini
+3: need to be cut, eg bra straps
+4: not so easy to cut, light leather
+5: tough to cut, heavy duty clothing
+10: indestructible!
+```
