@@ -43,6 +43,9 @@ TAKE OFF <character>'s <garment>
 TAKE <character>'s <garment> OFF
 REMOVE <garment> FROM <character>
 UNDRESS <character>
+RIP <character>'s <garment> OFF
+CUT OFF <character>'s <garment>
+
 ```
 
 Others (done
