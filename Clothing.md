@@ -74,7 +74,7 @@ createItem("vest", MADE_OF(materials.cloth), VEST_TOP(),
 );
 ```
 
-Note that pairs stay together; a pair of shoes is one object. If you take off a shoe, they both come off. 
+Note that pairs stay together; a pair of shoes is one object. If you take off a shoe, they both come off. Shoes and boots are not flagged as plurals, I recommend calling them "pair of ..."; it reads better (other garments are tagged as plural though).
 
 You can give a garment a `getRevealing` function, returning a value from 0 to 5, if it is revealing (such as a mesh shirt). 5 is the same as not wearing it at all, whilst 0 is probably not significant. This could change dynamically, say depending on how wet the character is. Currently this is only used when determining the nudity rating with `getExposure`.
 
@@ -91,4 +91,16 @@ Items have a "strength" attribute that determines how easily they can be ripped 
 4: not so easy to cut, light leather
 5: tough to cut, heavy duty clothing
 10: indestructible!
+```
+
+The strength is derived from the material of construction, if not otherwise specified, which in turn is cloth if not specified. The material must be given _after_ the garment type. For example:
+
+
+```
+createItem("leather_mini_skirt", SKIRT(0), MADE_OF(materials.leather),
+  {
+    alias:"leather mini-skirt",
+    examine:"A tight black leather skirt, hardly covering the legs at all",
+  }
+)
 ```
