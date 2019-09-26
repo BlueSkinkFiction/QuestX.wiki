@@ -27,32 +27,41 @@ BRIEFS
 HALTER
 SWIMSUIT(int height up the back)
 SWIM_SHORTS(Boolean long)
+SLING_BIKINI
 
 Underwear
 THONG
 BRA
 PANTIES
 BOXERS
+CORSET
+TIGHTS
 
 Footwear
 BOOTS(int height)
 SHOES
 
-Other
+Outer
 TEE_SHIRT(boolean low-cut)
 VEST_TOP(boolean cropped)
 BUTTONED_SHIRT(boolean cropped)
+JACKET(int length)
 SKIRT(int length)
-SHORTS(Boolean long)
+SHORTS(boolean long)
 PANTS
 DRESS(slots)
-JACKET(int length)
+JUMPSUIT(boolean cleaveageHidden)
+
+Other
+PASTIES
+COLLAR
+LOIN_CLOTH
 ```
 
 You may want to use these but override the values as required. For example, a tee-shirt with the lower part ripped off:
 
 ```
-createItem("teeshirt_ripped", MADE_OF(materials.cloth), TEE_SHIRT(),
+createItem("teeshirt_ripped", TEE_SHIRT(),
   {
     alias:"ripped tee-shirt",
     examine:"A white tee-shirt, with pretty much all the lower half ripped away.",
@@ -66,7 +75,7 @@ createItem("teeshirt_ripped", MADE_OF(materials.cloth), TEE_SHIRT(),
 Or a vest used as underwear:
 
 ```
-createItem("vest", MADE_OF(materials.cloth), VEST_TOP(),
+createItem("vest", VEST_TOP(),
   {
     examine:"A white vest.",
     layer:3,
@@ -74,13 +83,7 @@ createItem("vest", MADE_OF(materials.cloth), VEST_TOP(),
 );
 ```
 
-Note that pairs stay together; a pair of shoes is one object. If you take off a shoe, they both come off. Shoes and boots are not flagged as plurals, I recommend calling them "pair of ..."; it reads better (other garments are tagged as plural though).
-
-You can give a garment a `getRevealing` function, returning a value from 0 to 5, if it is revealing (such as a mesh shirt). 5 is the same as not wearing it at all, whilst 0 is probably not significant. This could change dynamically, say depending on how wet the character is. Currently this is only used when determining the nudity rating with `getExposure`.
-
-Pants, panties, boxers, briefs and thongs can all be pulled down around he ankles. Swimsuits can be pulled down to the waist, and then the ankles. Vest-tops, tee-shirts, bras and halters can be pulled up around the neck, and skirts and dresses up around the waist. Buttoned shirts and jackets can be unfastened.
-
-You can flag a skirt as "wrapSkirt" (i.e., set that attribute to true) to indicate it unfastens completely down one side. You can flag briefs as "sideTie". A halter can be given a "fastenVerb", either "fasten" or "tie", can be flagged fastenFront, and have "fastenStyle" set to "strapless", "halter" or "bra" (default). A dress can be flagged as "strapless". These will help determine if the item can be fully removed when tied up.
+### Materials
 
 Items have a "strength" attribute that determines how easily they can be ripped off.
 
@@ -104,3 +107,15 @@ createItem("leather_mini_skirt", SKIRT(0), MADE_OF(materials.leather),
   }
 )
 ```
+
+
+### Notes
+
+Pairs stay together; a pair of shoes is one object. If you take off a shoe, they both come off. Shoes and boots should get call "a pair of ..." when listed if you use the templates above.
+
+You can give a garment a `getRevealing` function, returning a value from 0 to 5, if it is revealing (such as a mesh shirt). 5 is the same as not wearing it at all, whilst 0 is probably not significant. This could change dynamically, say depending on how wet the character is. Currently this is only used when determining the nudity rating with `getExposure`.
+
+Pants, panties, boxers, briefs and thongs can all be pulled down around the ankles. Swimsuits can be pulled down to the waist, and then the ankles. Vest-tops, tee-shirts, bras and halters can be pulled up around the neck, and skirts and dresses up around the waist. Buttoned shirts and jackets can be unfastened.
+
+You can flag a skirt as "wrapSkirt" (i.e., set that attribute to true) to indicate it unfastens completely down one side. You can flag briefs as "sideTie". A halter and jumpsuit can be given a "fastenVerb", either "fasten" or "tie" or, for a jiumpsuit, "zip". A halter can also be flagged fastenFront, and have "fastenStyle" set to "strapless", "halter" or "bra" (default). A dress can be flagged as "strapless". These will help determine if the item can be fully removed when tied up.
+
