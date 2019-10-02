@@ -28,6 +28,7 @@ HALTER
 SWIMSUIT(int height up the back)
 SWIM_SHORTS(Boolean long)
 SLING_BIKINI
+THONG_SW
 
 Underwear
 THONG
@@ -41,13 +42,15 @@ Footwear
 BOOTS(int height)
 SHOES
 
-Outer
+Casual
 TEE_SHIRT(boolean low-cut)
 VEST_TOP(boolean cropped)
+SHORTS(boolean long)
+
+Smart
 BUTTONED_SHIRT(boolean cropped)
 JACKET(int length)
 SKIRT(int length)
-SHORTS(boolean long)
 PANTS
 DRESS(slots)
 JUMPSUIT(boolean cleaveageHidden)
