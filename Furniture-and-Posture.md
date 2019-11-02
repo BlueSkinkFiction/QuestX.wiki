@@ -2,6 +2,7 @@ QuestX introduces various positions. There are three categories, the first assoc
 
 A character's posture is set in their `posture` attribute. If this is bondage, the `restraint` attribute will contain the device's name. If it is furniture, the `postureFurniture` will contain the name of the furniture.
 
+I a character is reclining, he can ROLL OVER.
 
 
 ### Bondage and free
