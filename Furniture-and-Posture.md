@@ -2,7 +2,7 @@ QuestX introduces various positions. There are three categories, the first assoc
 
 A character's posture is set in their `posture` attribute. If this is bondage, the `restraint` attribute will contain the device's name. If it is furniture, the `postureFurniture` will contain the name of the furniture.
 
-I a character is reclining, he can ROLL OVER.
+If a character is reclining, he can ROLL OVER. The system will try to make transitions natural, so if the character goes from reclining to laying face down, it will say she rolls over.
 
 
 ### Bondage and free
@@ -13,8 +13,8 @@ standing
 kneeling
 bending over
 sitting
-lying face down
-lying back
+facedown
+reclining
 on ? hands and knees
 ```
 
@@ -61,4 +61,9 @@ createItem("chair", MADE_OF(materials.plastic), EROTIC_FURNITURE({sit:true, stra
   loc:"lounge",
   res.hidesWhenSitting = ["buttocks", "lowerback"]
 });
+
+createItem("bed", MADE_OF(materials.wood), EROTIC_FURNITURE({recline:true, sit:true}), {
+  loc:"bedroom",
+});
 ```
+Note that characters can lie face down on the bed as well as face up as it is flagged for reclining.
