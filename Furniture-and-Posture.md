@@ -15,9 +15,9 @@ crawling | CRAWL<br>GET ON HANDS AND KNEES | n/a | no
 straddling | STRADDLE | straddle | yes
 
 
-If a character is reclining, he can ROLL OVER. The system will try to make transitions natural, so if the character goes from reclining to laying face down, it will say she rolls over.
+If a character is reclining, he can ROLL OVER. The system will also try to make transitions natural, so if the character goes from reclining to laying face down, it will say she rolls over.
 
-Bondage and free postures are handled differently to furniture. You can add additional postures by adding to this array: `erotica.POSITIONS_LIST`. a posture is a dictionary, which looks like this:
+Bondage and free postures are handled differently to furniture. You can add additional postures by adding to this array: `erotica.POSITIONS_LIST`. A posture is a dictionary, which looks like this:
 
 ```
   {
@@ -31,6 +31,8 @@ Bondage and free postures are handled differently to furniture. You can add addi
     },
   },
 ```
+
+Some postures add "on the floor" if appropriate. You can modify the surface by setting the `postureSurface` attribute of the room.
 
 
 ### Furniture
