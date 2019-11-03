@@ -12,8 +12,8 @@ Postures (all done)
 Interacting with bodyparts (requires fine-tuning and some responses added, mostly done)
 
 ```
-(GROPE|FINGER|LICK|KISS|SMACK|SUCK) <character>'s (LEFT|RIGHT)? <bodypart>
-(GROPE|FINGER|LICK|KISS|SMACK|SUCK) MY (LEFT|RIGHT)? <bodypart>
+(GROPE|FINGER|LICK|KISS|SMACK|SUCK|TICKLE) <character>'s (LEFT|RIGHT)? <bodypart>
+(GROPE|FINGER|LICK|KISS|SMACK|SUCK|TICKLE) MY (LEFT|RIGHT)? <bodypart>
 ```
 
 These are effectively shirt cuts to the above (all done, but note qualifiers above)
