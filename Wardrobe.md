@@ -10,7 +10,7 @@ So, for example, to give the NPC Joanna a red tee-shirt, we can do:
 const garment = erotica.createGarment("teeshirt_black", "Joanna", "red")
 ```
 
-By default, the word "black" in the prototype is replaced by a color, which, if a string list, is picked at random. If color is omitted then a random color is picked from a default list for that garment (the "colors" attribute). That behavior can be modified for any garment with a `variFunc` attribute (currently only swimsuit_yellow_panel and teeshirt_black_with_logo), which takes the color and any other options, so could add logos or whatever.
+By default, the word "black" in the prototype is replaced by a color, which, if a string list, is picked at random. If color is omitted then a random color is picked from a default list for that garment (the "colors" attribute). That behavior can be modified for any garment with a `variFunc` attribute (currently only swimsuit_yellow_panel and teeshirt_black_with_logo), which takes the color, so could add logos or whatever.
 
 ### Swimwear
 
