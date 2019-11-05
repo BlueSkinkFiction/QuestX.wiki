@@ -1,6 +1,8 @@
 What is an adult story without characters undressing? Actually, I might have gone over board on this side, but it is pretty comprehensive.
 
-Garments are created as normal, but you must use the following slots:
+Garments are created as normal, but with WEARABLE_X, instead of WEARABLE.
+
+You must use the following slots:
 
 > foot, calf, knee, thigh, hip, buttock, hand, wrist, arm, shoulder, lowerback, upperback, midriff, chest, nipple, cleavage, neck, head, nose, mouth, crotch
 
@@ -19,7 +21,7 @@ The layers are:
 10 - overcoat
 ```
 
-For convenience, you can use these templates, which all inherit from WEARABLE (or use the [wardrobe](https://github.com/BlueSkinkFiction/QuestX/wiki/Wardrobe)). Some take a parameter to allow some variation (and for a dress, you need to specify the slots).
+For convenience, you can use these templates, which all inherit from WEARABLE_X (or alternatively use the [wardrobe](https://github.com/BlueSkinkFiction/QuestX/wiki/Wardrobe)). Some take a parameter to allow some variation (and for a dress, you need to specify the slots).
 
 ```
 Swimwear
@@ -61,29 +63,25 @@ COLLAR
 LOIN_CLOTH
 ```
 
-You may want to use these but override the values as required. For example, a tee-shirt with the lower part ripped off:
+You may want to use these but override the values as required. For example, a tee-shirt with the lower part ripped off could be done like this:
 
 ```
-createItem("teeshirt_ripped", TEE_SHIRT(),
-  {
-    alias:"ripped tee-shirt",
-    examine:"A white tee-shirt, with pretty much all the lower half ripped away.",
-    colours:"black;white",
-    image:"teeshirt_white",
-    slots:["chest", "cleavage", "nipple", "upperback", "shoulder"],
-  }
-);
+createItem("teeshirt_ripped", TEE_SHIRT(), {
+  alias:"ripped tee-shirt",
+  examine:"A white tee-shirt, with pretty much all the lower half ripped away.",
+  colours:"black;white",
+  image:"teeshirt_white",
+  slots:["chest", "cleavage", "nipple", "upperback", "shoulder"],
+});
 ```
 
 Or a vest used as underwear:
 
 ```
-createItem("vest", VEST_TOP(),
-  {
-    examine:"A white vest.",
-    layer:3,
-  }
-);
+createItem("vest", VEST_TOP(), {
+  examine:"A white vest.",
+  layer:3,
+});
 ```
 
 ### Materials
@@ -103,12 +101,10 @@ The strength is derived from the material of construction, if not otherwise spec
 
 
 ```
-createItem("leather_mini_skirt", SKIRT(0), MADE_OF(materials.leather),
-  {
-    alias:"leather mini-skirt",
-    examine:"A tight black leather skirt, hardly covering the legs at all",
-  }
-)
+createItem("leather_mini_skirt", SKIRT(0), MADE_OF(materials.leather), {
+  alias:"leather mini-skirt",
+  examine:"A tight black leather skirt, hardly covering the legs at all",
+})
 ```
 
 
@@ -120,5 +116,5 @@ You can give a garment a `getRevealing` function, returning a value from 0 to 5,
 
 Pants, panties, boxers, briefs and thongs can all be pulled down around the ankles. Swimsuits can be pulled down to the waist, and then the ankles. Vest-tops, tee-shirts, bras and halters can be pulled up around the neck, and skirts and dresses up around the waist. Buttoned shirts and jackets can be unfastened.
 
-You can flag a skirt as "wrapSkirt" (i.e., set that attribute to true) to indicate it unfastens completely down one side. You can flag briefs as "sideTie". A halter and jumpsuit can be given a "fastenVerb", either "fasten" or "tie" or, for a jiumpsuit, "zip". A halter can also be flagged fastenFront, and have "fastenStyle" set to "strapless", "halter" or "bra" (default). A dress can be flagged as "strapless". These will help determine if the item can be fully removed when tied up.
+You can flag a skirt as "wrapSkirt" (i.e., set that attribute to true) to indicate it unfastens completely down one side. You can flag briefs as "sideTie". A halter and jumpsuit can be given a "fastenVerb", either "fasten" or "tie" or, for a jumpsuit, "zip". A halter can also be flagged fastenFront, and have "fastenStyle" set to "strapless", "halter" or "bra" (default). A dress can be flagged as "strapless". These will help determine if the item can be fully removed when tied up.
 
