@@ -22,7 +22,9 @@ You can override `bodyPartAdjectives` (a dictionary, not a function, note) to gi
 
 Now the player might see "You kiss her tattooed lower back."
 
-Various other attributes. Most are not used, but are set by the random NPC generator, so may get used at some point.
+### Various other attributes
+
+Most of these are not currently used, but are set by the random NPC generator, so may get used at some point.
 
 attribute|type|comment
 ---|---|---
@@ -46,9 +48,7 @@ Some values will change over the course of the game. These range from 0 to 100, 
 To determine how aroused a character is, use the `getArousal` function. By default, this accesses the `arousal` attribute so to change arousal, just modify that. Alternatively, give your own `getArousal` function.
 
 
-
-
-### Other
+### getIntimateRating
 
 You can override `getIntimateRating` to have an erotic actor have a fetish for a body part. Have it return a number for a recognised body part, or false for anything else. This NPC will find kissing his feet especially arousing.
 
@@ -56,6 +56,8 @@ You can override `getIntimateRating` to have an erotic actor have a fetish for a
       if (bpName === "foot") return 5;
       return false;
     },
+
+### willingToExpose
 
 As a guideline, a woman with `willingToExpose` of 3 will refuse to go in a very public area in a bikini, will be reluctant with `willingToExpose` of 4 and happy to do so at 5. At 8 or 9 she will be reluctant in a thong, but at 11 will be happy naked anywhere.
 
