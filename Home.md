@@ -12,9 +12,9 @@ You should put it in its own folder (directory), call it whatever you want.
 
 Download the QuestX files to your computer. There are two folders, plus a file, page-x.html; it all needs to get into that new folder you just created. So now if you look in that folder you should see a whole load of sub-folders including "libx" and "game-x" from QuestX; and "game", "lang" and "lib" from Quest 6, as well as a couple of files.
 
-Click on "page.html" and you will see the Quest 6 base game in your browser (nothing from QuestX yet). Press F12 on your keyboard to see the console (you may also need to select the console tab) and check it is not complaining that it cannot find a file. If it cannot it, this is an issue with Quest 6, take it up with them!
+Double click on "page.html" and you will see the Quest 6 base game in your browser (nothing from QuestX yet). Press F12 on your keyboard to see the console (you may also need to select the console tab) and check it is not complaining that it cannot find a file. If it cannot it, this is an issue with Quest 6, take it up with them!
 
-If you now click on page-x.html you will see an example game (really just a place for me to test stuff, so don't expect a plot of anything!). Press F12 again to see the console and check it is not complaining that it cannot find a file.
+If you now double click on "page-x.html" you will see an example game (really just a place for me to test stuff, so don't expect a plot or anything!). Press F12 again to see the console and check it is not complaining that it cannot find a file.
 
 ### Create a game
 
@@ -28,7 +28,7 @@ To create you own game, you will be editing the files in the "game" folder, as t
     }
   </script>
 ```
-After the second line you need to insert three new lines, so it looks like this, so it will include the extra files:
+After the second line you need to insert three new lines, so it looks like this; this will have it include the extra files:
 
 ```
   <script src="lib/commands.js"></script>
@@ -42,7 +42,7 @@ After the second line you need to insert three new lines, so it looks like this,
   </script>
 ```
 
-Now go into the "game/settings.js" file, to tell Quest exactly which files to include. You need to add this line:
+Now go into the "game/settings.js" file. To tell Quest exactly which files to include, you need to add this line (it does not matter where):
 ```
 const FILES_X = ["setupX", "responsesX", "npcX", "templatesX", "commandsX", "worldX", "madeof", "wearableX", "wardrobe", "generator", "lists"];
 ```
