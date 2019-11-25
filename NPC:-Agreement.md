@@ -2,7 +2,7 @@ You can ask an NPC to do pretty much anything, just prefix the command with the 
 
 > MARY,KISS MY MOUTH
 
-And you can usually just use the first letter (as long as no other NPCs with names starting with that letter are around). Quewst 6 has a `getAgreement` attribute that is used to decide whether the NPC wants to actually do it. Quest X uses that to do some of the work, butthe fine control is down to you, the author.
+Quest 6 has a `getAgreement` attribute that is used to decide whether the NPC wants to actually do it. Quest X uses that to do some of the work, but the fine control is down to you, the author.
 
 Each of these functions should return `true` if the character is willing to follow the instruction and `false` otherwise. If it returns `false` it must also give a message indicating refusal, but it is good to do so anyway.
 
