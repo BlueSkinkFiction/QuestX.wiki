@@ -22,6 +22,15 @@ You can override `bodyPartAdjectives` (a dictionary, not a function, note) to gi
 
 Now the player might see "You kiss her tattooed lower back."
 
+You can also give body parts a description which will appear if the player looks at that body part.
+
+    bodyPartDescs:{
+      tit:'She has huge melons.',
+      thigh:'Her legs go on for miles!',
+    },
+
+
+
 ### Various other attributes
 
 Most of these are not currently used, but are set by the random NPC generator, so may get used at some point.
