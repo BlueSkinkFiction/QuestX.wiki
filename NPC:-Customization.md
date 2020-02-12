@@ -71,3 +71,11 @@ You can override `getIntimateRating` to have an erotic actor have a fetish for a
 As a guideline, a woman with `willingToExpose` of 3 will refuse to go in a very public area in a bikini, will be reluctant with `willingToExpose` of 4 and happy to do so at 5. At 8 or 9 she will be reluctant in a thong, but at 11 will be happy naked anywhere.
 
 You can override the `getWillingToExpose` function for more power.
+
+### Alternative bodies
+
+The system defaults to simple male and female bodies, but is readily adaptable to other schemes. Create your character as normal, then set the attributes "hasCock", "hasPussy" and "hasTits" as desired.
+
+For more unusual schemes, you can override the "hasBodyPart" function for full control. This allows you to add new and novel body parts to a character.
+
+If you are using alternative body schemes, you should give your NPCs custom "getInstantAttraction" functions too, as by default this assumes male and female.
