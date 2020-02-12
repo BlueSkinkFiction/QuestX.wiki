@@ -4,7 +4,7 @@ Garments are created as normal, but with WEARABLE_X, instead of WEARABLE.
 
 You must use the following slots:
 
-> foot, calf, knee, thigh, hip, buttock, hand, wrist, arm, shoulder, lowerback, upperback, midriff, chest, nipple, cleavage, neck, head, nose, mouth, crotch
+> foot, calf, knee, thigh, hip, buttock, hand, wrist, arm, shoulder, lowerback, upperback, midriff, chest, nipple, cleavage, neck, head, nose, mouth, crotch, groin
 
 For more exotic NPCs, you can also include tail, wing, horn (and any bodypart you have created yourself).
 
