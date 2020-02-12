@@ -48,6 +48,7 @@ bust|int|From 1 to 5
 hasHugeBoobs|boolean|optional
 hasHugeCock|boolean|optional
 
+Note that actors default to having proper names. Set properName to true otherwise.
 
 
 ### Arousal
