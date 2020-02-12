@@ -42,7 +42,7 @@ TIGHTS
 
 Footwear
 BOOTS(int height)
-SHOES
+SHOES(string short name)
 
 Casual
 TEE_SHIRT(boolean low-cut)
@@ -54,7 +54,7 @@ Smart
 BUTTONED_SHIRT(boolean cropped)
 JACKET(int length)
 SKIRT(int length)
-PANTS
+PANTS(string short name)
 DRESS(slots)
 JUMPSUIT(boolean cleaveageHidden)
 
