@@ -48,6 +48,7 @@ Casual
 TEE_SHIRT(boolean low-cut)
 VEST_TOP(boolean cropped)
 SHORTS(boolean long)
+DAISY_DUKES
 
 Smart
 BUTTONED_SHIRT(boolean cropped)
