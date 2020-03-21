@@ -21,7 +21,10 @@ If you now double click on "page-x.html" you will see an example game (really ju
 To create you own game, you will be editing the files in the "game" folder, as they are basically a blank slate for you. The first thing to do is add a line to the settings.js, which have Quest load the library files.
 
 ```
-settings.customLibraries.push({folder:'libx', files:["setupX", "responsesX", "npcX", "templatesX", "commandsX", "worldX", "madeof", "wearableX", "wardrobe", "generator", "lists"]})
+settings.customLibraries.push({folder:'libx', files:[
+  "setupX", "responsesX", "npcX", "templatesX", "commandsX",
+  "worldX", "madeof", "wearableX", "wardrobe", "generator", "lists"
+]})
 ```
 
 Now go into "game/data.js" and create your game. I suggest you start with [here](https://github.com/BlueSkinkFiction/QuestX/wiki/NPCs-and-the-Player) for creating your NPCs and the player too. Note that furniture and clothing also must be created in the QuestX way.
