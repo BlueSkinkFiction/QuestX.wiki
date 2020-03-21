@@ -18,33 +18,10 @@ If you now double click on "page-x.html" you will see an example game (really ju
 
 ### Create a game
 
-To create you own game, you will be editing the files in the "game" folder, as they are basically a blank slate for you, but first we need to change "page.html" to use the the Quest X files. Around line 40 or so you should see some lines that look like this:
+To create you own game, you will be editing the files in the "game" folder, as they are basically a blank slate for you. The first thing to do is add a line to the settings.js, which have Quest load the library files.
 
 ```
-  <script src="lib/commands.js"></script>
-  <script>
-    for (let i = 0; i < FILES.length; i++) {
-      document.writeln('<script src="' + FOLDER + '/' + FILES[i] + '.js"></scr' + "ipt>"); 
-    }
-  </script>
-```
-After the second line you need to insert three new lines, so it looks like this; this will have it include the extra files:
-
-```
-  <script src="lib/commands.js"></script>
-  <script>
-    for (let i = 0; i < FILES_X.length; i++) {
-      document.writeln('<script src="libx/' + FILES_X[i] + '.js"></scr' + "ipt>"); 
-    }
-    for (let i = 0; i < FILES.length; i++) {
-      document.writeln('<script src="' + FOLDER + '/' + FILES[i] + '.js"></scr' + "ipt>"); 
-    }
-  </script>
-```
-
-Now go into the "game/settings.js" file. To tell Quest exactly which files to include, you need to add this line (it does not matter where):
-```
-const FILES_X = ["setupX", "responsesX", "npcX", "templatesX", "commandsX", "worldX", "madeof", "wearableX", "wardrobe", "generator", "lists"];
+settings.customLibraries.push({folder:'libx', files:["setupX", "responsesX", "npcX", "templatesX", "commandsX", "worldX", "madeof", "wearableX", "wardrobe", "generator", "lists"]})
 ```
 
 Now go into "game/data.js" and create your game. I suggest you start with [here](https://github.com/BlueSkinkFiction/QuestX/wiki/NPCs-and-the-Player) for creating your NPCs and the player too. Note that furniture and clothing also must be created in the QuestX way.
