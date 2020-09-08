@@ -80,3 +80,8 @@ The system defaults to simple male and female bodies, but is readily adaptable t
 For more unusual schemes, you can override the "hasBodyPart" function for full control. This allows you to add new and novel body parts to a character.
 
 If you are using alternative body schemes, you should give your NPCs custom "getInstantAttraction" functions too, as by default this assumes male and female.
+
+
+### attactedToWomen, attactedToMen
+
+Use these to set up basic attraction to male and female, rating from 0 to 5 (0 would be some degree of revulsion).
