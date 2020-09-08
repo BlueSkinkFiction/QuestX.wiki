@@ -119,3 +119,26 @@ Pants, panties, boxers, briefs and thongs can all be pulled down around the ankl
 
 You can flag a skirt as "wrapSkirt" (i.e., set that attribute to true) to indicate it unfastens completely down one side. You can flag briefs as "sideTie". A halter and jumpsuit can be given a "fastenVerb", either "fasten" or "tie" or, for a jumpsuit, "zip". A halter can also be flagged fastenFront, and have "fastenStyle" set to "strapless", "halter" or "bra" (default). A dress can be flagged as "strapless". These will help determine if the item can be fully removed when tied up.
 
+### Exposure
+
+Use the `getExposure` function to get an indicate of how bare a character is, from 0 to 24. As a guide:
+
+     Exposure for women
+     24 - naked
+     20 - thong
+     18 - bikini briefs or thonged bikini
+     13 - mesh t-shirt over bikini briefs
+     8 - bikini
+     7 - mesh t-shirt over bikini
+     6 - swimsuit or t-shirt over bikini
+     4 - daisy dukes and t-shirt
+     0 - shoes, jeans, t-shirt
+     
+     Exposure for men
+     24 - naked
+     16 - thong
+     6 - briefs
+     4 - swimshorts
+     0 - shorts and t-shirt
+
+
