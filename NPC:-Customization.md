@@ -82,10 +82,10 @@ For more unusual schemes, you can override the "hasBodyPart" function for full c
 If you are using alternative body schemes, you should give your NPCs custom "getInstantAttraction" functions too, as by default this assumes male and female.
 
 
-### attactedToWomen, attactedToMen, slutty, exhibitionist, kinky
+### attactedToWomen, attactedToMen, slutty, exhibitionist, kinky, dirtyTalk
 
 These are all ratings from 0 to 5. Use "attactedToWomen" and "attactedToMen" to set up basic attraction to male and female (0 would be some degree of revulsion, 2 indifference). Default to 4.
 
-"slutty" is how eagerly he or she will have sex, "exhibitionist" how eager to strip, and "kinky" how eager to do kinky stuff. These three default to two.
+"slutty" is how eagerly he or she will have sex, "exhibitionist" how eager to strip, "kinky" how eager to do kinky stuff and "dirtyTalk" how eager to talk about sex. These all default to two.
 
 
