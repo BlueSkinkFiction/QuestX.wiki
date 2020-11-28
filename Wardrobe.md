@@ -43,7 +43,7 @@ None of these functions return anything.
 
 ### Prototypes
 
-Item marked with an asterisk can be various colors.
+Item with black in the name should support various colors.
 
 ```
 - Footwear
@@ -51,32 +51,44 @@ boots_ankle
 boots_calf
 boots_thigh
 heels
+sandals
+trainers
 
 - Underwear
-thong_black*
-thong_fuckme_black*
+thong_black
+thong_fuckme_black
 thong_loveheart
-bra*
+panties_black
+briefs_black
+boxers_black
+bra_black
+sports_bra
+thick_tights
 
 - Casual wear
-teeshirt_black*
-teeshirt_black_with_logo*
-teeshirt_slut_black*
-teeshirt_ripped*
+teeshirt_black
+teeshirt_black_with_logo
+teeshirt_slut_black
+teeshirt_ripped
+croptop_black
+blouse_black
+shirt_black
 skirt_floral
-skirt_black*
+skirt_black
 denim_skirt
+mini_skirt
+micro_skirt
 daisy_dukes
-mini_skirt*
-micro_skirt*
-croptop_black*
+jeans
+ripped_jeans
+legings_black
 
 - Dresses
-dress_strapless*
-dress_micro*
-dress_short*
-dress_side*
-dress_split*
+dress_strapless
+dress_micro
+dress_short
+dress_side
+dress_split
 dress_goth
 dress_pvc_red
 dress_mesh
@@ -84,18 +96,18 @@ dress_gauze
 maid_outfit
 
 - Swimwear
-posing_pouch*
-shorts_black*
-briefs_black_m*
-swimsuit_black_scooped*
-thong_black_sw*
-swimsuit_black*
-swimsuit_yellow_panel*
-halter_black*
-bandeau_black*
-briefs_black*
-sling_black*
-halter_minimal_black*
+posing_pouch
+shorts_black
+briefs_black_m
+swimsuit_black_scooped
+thong_black_sw
+swimsuit_black
+swimsuit_yellow_panel
+halter_black
+bandeau_black
+briefs_black
+sling_black
+halter_minimal_black
 halter_us
 briefs_us
 
@@ -114,5 +126,7 @@ loin_cloth
 tassels
 thong_sequined
 halter_leopard
-
+catsuit
+bowtie_black
+tie_black
 
