@@ -71,6 +71,7 @@ teeshirt_black_with_logo
 teeshirt_slut_black
 teeshirt_ripped
 croptop_black
+vesttop_black
 blouse_black
 shirt_black
 skirt_floral
