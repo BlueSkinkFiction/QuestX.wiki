@@ -123,6 +123,7 @@ You can flag a skirt as "wrapSkirt" (i.e., set that attribute to true) to indica
 
 Use the `getExposure` function to get an indicate of how bare a character is, from 0 to 24. As a guide:
 
+```
      Exposure for women
      24 - naked
      20 - thong
@@ -140,5 +141,24 @@ Use the `getExposure` function to get an indicate of how bare a character is, fr
      6 - briefs
      4 - swimshorts
      0 - shorts and t-shirt
+```
+
+### Agenda
+
+You can give an NPC new agenda items
+
+agenda.removeGarment: Remove one item, which can be specified. If it is, it does not check what else is worn.
+
+agenda.strip: Remove one item per turn until naked.
+
+agenda.stripTo: Remove one item per turn until the next item is the one specified (which is not taken off).
+
+agenda.stripToN: Remove one item per turn until wearing specified number (which is not taken off).
+
+agenda.wearGarment: Wear one item. It does not check what else is worn.
+
+agenda.wearCostume: Wear each item in list, one garment per turn. It does not check what else is worn.
+
+agenda.posture: Not clothing, but still. Can bendover, straddle, siton, reclineon, standon, kneel, bendover, sit, liefacedown, lieback, crawl
 
 
