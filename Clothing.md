@@ -143,6 +143,25 @@ Use the `getExposure` function to get an indicate of how bare a character is, fr
      0 - shorts and t-shirt
 ```
 
+### Clothing-related Functions
+
+There are various functions on NPCs that relate to clothing:
+
+* getWearing(): Gets all garments worn as array
+* getWearingVisible(): Gets garments worn that can be seen as array
+* getOuterWearable(slot, considerBondage): Gets the outermost garment (or bondage equipment) covering the given slot
+* getWearingUnslotted(): Gets all garments without slots that are worn as array
+* isNaked(ignoreFootwear): Returns `true` if NPC is naked
+* dressUp(garmentName1, garmentName2...): Removes the NPC's clothing, replacing it with the given item names
+* firstToRemove(): Get the garment the NPC would remove first
+* clothingTypeOnlyFor(garmentType, ignoreFootwear): Returns `true` if everything the NPC is wearing is of the given type
+* clothingTypeIncludesFor(garmentType, ignoreFootwear): Returns `true` if at least one thing the NPC is wearing is of the given type
+* testCostume(garmentsArray, ignoreFootwear): Returns `true` if the NPC is wearing exactly the items listed
+* getExposure(): Returns a rating from how naked the NPC feels, from 0 to 24
+* getExposureWithout(garment): Returns a rating from how naked the NPC would feel without the given garment, from 0 to 24
+* getWillingToRemove(garment): Returns a rating for how the NPC would feel about removing the given garment; erotica.REFUSE, erotica.RELUCTANT or erotica.HAPPY
+
+
 ### Agenda
 
 You can give an NPC new agenda items
