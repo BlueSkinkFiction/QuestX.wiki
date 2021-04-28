@@ -51,11 +51,21 @@ hasHugeCock|boolean|optional
 Note that actors default to having proper names. Set properName to true otherwise.
 
 
-### Arousal
+# Tracking State
 
 Some values will change over the course of the game. These range from 0 to 100, rather than the usual 0 to 10, as more fine control is expected, particularly when changing them - you might want how an NPC is attracted to another to just go up a tiny bit in a certain situation.
 
+### Arousal
+
 To determine how aroused a character is, use the `getArousal` function. By default, this accesses the `arousal` attribute so to change arousal, just modify that. Alternatively, give your own `getArousal` function.
+
+Arousal is updated each turn via "updateArousal", which will cause a 10% decrease but a increase depending on the instane attraction of other NPCs near by (well, three of them at most, and it takes time).
+
+Use "arousalBomb", with a rating from 1 to 10, when anb NPC does something special, to increase the arousal of other NPCs here.
+
+### Reputation
+
+This is how much of a bitch or creep everyone else things the character is. Starts at zero, and goes up, with the character getting increasingy disliked.
 
 
 ### getIntimateRating
