@@ -40,6 +40,7 @@ PANTIES
 BOXERS
 CORSET
 TIGHTS
+HOSE(int height) (i.e., socks and stockings)
 
 Footwear
 BOOTS(int height)
