@@ -27,6 +27,6 @@ settings.customLibraries.push({folder:'libx', files:[
 ]})
 ```
 
-Now go into "game/data.js" and create your game. I suggest you start with [here](https://github.com/BlueSkinkFiction/QuestX/wiki/NPCs-and-the-Player) for creating your NPCs and the player too. Note that furniture and clothing also must be created in the QuestX way.
+Now go into "game/data.js" and create your game. I suggest you start with [here](https://github.com/BlueSkinkFiction/QuestX/wiki/NPCs-and-the-Player) for creating your NPCs and the player too, as you have to use the ACTOR template. Note that furniture and clothing also must be created in the QuestX way.
 
 
