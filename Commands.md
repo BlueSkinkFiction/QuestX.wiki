@@ -40,6 +40,12 @@ CUT OFF <character>'s <garment>
 
 ```
 
+Substances (done, I think)
+```
+POUR <liquid> DOWN <character>'s <garment>
+POUR <liquid> OVER <character>'s <bodypart>
+```
+
 Bondage (done)
 ```
 CHAIN <character>
@@ -70,8 +76,6 @@ Outstanding
 ```
 RUB <bodypart> AGAINST <character>
 RUB <bodypart> AGAINST <character>'s <bodypart>
-POUR <liquid> DOWN <character>'s <garment>
-POUR <liquid> OVER <character>'s <bodypart>
 ```
 
 
