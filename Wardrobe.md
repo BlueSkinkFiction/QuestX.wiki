@@ -2,7 +2,7 @@ The wardrobe.js file offers a quick way to create clothing.
 
 ### createGarment
 
-The primary function is erotica.createGarment, which should be sent the prototype, the name of the location the garment should be created at (if that is an NPC, it will be set to be worn), and some other options. The garment is returned.
+The primary function is `erotica.createGarment`, which should be sent the prototype, the name of the location the garment should be created at (if that is an NPC, it will be set to be worn), the color and some other options. The garment is returned.
 
 So, for example, to give the NPC Joanna a red tee-shirt, we can do:
 
@@ -53,6 +53,8 @@ boots_thigh
 heels
 sandals
 trainers
+shoes
+pumps
 
 - Underwear
 thong_black
@@ -63,9 +65,13 @@ briefs_black
 boxers_black
 bra_black
 sports_bra
-thick_tights
+thick_tights_black
+socks_black
+stockings
+fishnet_stockings
 
 - Casual wear
+jacket_black
 teeshirt_black
 teeshirt_black_with_logo
 teeshirt_slut_black
@@ -82,7 +88,8 @@ micro_skirt
 daisy_dukes
 jeans
 ripped_jeans
-legings_black
+leggings_black
+pants_black
 
 - Dresses
 dress_strapless
@@ -90,6 +97,7 @@ dress_micro
 dress_short
 dress_side
 dress_split
+dress_long
 dress_goth
 dress_pvc_red
 dress_mesh
@@ -106,8 +114,9 @@ swimsuit_black
 swimsuit_yellow_panel
 halter_black
 bandeau_black
-briefs_black
+briefs_black_sw
 sling_black
+sling_red
 halter_minimal_black
 halter_us
 briefs_us
@@ -115,19 +124,23 @@ briefs_us
 - Leatherwear
 leather_corset
 leather_belt_skirt
-leather_collar
 leather_thong
 leather_halter
 leather_dress
 leather_mini_skirt
+leather_collar
 
 - Miscellany...
-handcuffs
-loin_cloth
-tassels
 thong_sequined
 halter_leopard
 catsuit
+loin_cloth
+tassels
 bowtie_black
 tie_black
+```
+
+As an aside, you can get a list of current object in the game, which will include this lot, with:
+```
+for (const k of w) debugmsg(w[k].name])
 
