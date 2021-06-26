@@ -34,6 +34,7 @@ THONG_SW
 
 Underwear
 THONG
+THONG_M (a thong design for a guy)
 BRA
 PANTIES
 BOXERS
@@ -62,6 +63,7 @@ Other
 PASTIES
 COLLAR
 LOIN_CLOTH
+TIE
 ```
 
 You may want to use these but override the values as required. For example, a tee-shirt with the lower part ripped off could be done like this:
