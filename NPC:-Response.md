@@ -6,6 +6,8 @@ The way the system works is it looks in the "erotica.defaultResponses" array (in
 
 Before hand it calculates a "rating" based on  how happy the target is about this. It various from less than -15 (horrified) to perhaps 50 or more (very keen), with around 15 being the threshold for willing.
 
+This is partly based on a penalty on how intimate the body part is, and the target's "bpIntimateFactor", which is based om the attraction - the more intimate the body part and the more repulsed by the character the greater the penalty.
+
 The system then goes though each entry in the array until it find a match and does that one.
 
 ### Custom Responses
