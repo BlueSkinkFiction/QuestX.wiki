@@ -12,6 +12,20 @@ const garment = erotica.createGarment("teeshirt_black", "Joanna", "red")
 
 By default, the word "black" in the prototype is replaced by a color, which, if a string list, is picked at random. If color is omitted then a random color is picked from a default list for that garment (the "colors" attribute). That behavior can be modified for any garment with a `variFunc` attribute (currently only swimsuit_yellow_panel and teeshirt_black_with_logo), which takes the color, so could add logos or whatever.
 
+
+### Outfit
+
+You can give an NPC a whole outfit with `erotica.createOutfit`. It wants the name of the NPC and an array of items. Each member of the array should be the prototype and the color. You can also add a dictionary of attributes that will be given to the garment.
+
+```
+erotica.createOutfit('Joanna', [
+    ['thong_black', 'black'],
+    ['bra_black', 'black'],
+    ['dress_split', 'red'],
+    ['heels', 'black'],
+])
+```
+
 ### Swimwear
 
 You can use the following functions to create random swimwear. To give swimwear to a character, say Joanna:
@@ -67,8 +81,9 @@ bra_black
 sports_bra
 thick_tights_black
 socks_black
-stockings
+stockings_black
 fishnet_stockings
+corset_black
 
 - Casual wear
 jacket_black
@@ -124,6 +139,7 @@ briefs_us
 - Leatherwear
 leather_corset
 leather_belt_skirt
+leather_thong_m
 leather_thong
 leather_halter
 leather_dress
@@ -135,6 +151,7 @@ thong_sequined
 halter_leopard
 catsuit
 loin_cloth
+belt_black
 tassels
 bowtie_black
 tie_black
