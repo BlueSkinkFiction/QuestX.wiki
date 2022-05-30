@@ -12,6 +12,14 @@ const garment = erotica.createGarment("teeshirt_black", "Joanna", "red")
 
 By default, the word "black" in the prototype is replaced by a color, which, if a string list, is picked at random. If color is omitted then a random color is picked from a default list for that garment (the "colors" attribute). That behavior can be modified for any garment with a `variFunc` attribute (currently only swimsuit_yellow_panel and teeshirt_black_with_logo), which takes the color, so could add logos or whatever.
 
+The garment will be named from the NPC followed by an underscore followed by the prototype name with the color replaced, so for the above, that would be "Joanna_teeshirt_red". If there is no location or the location is not the player or an NPC that part is left off. A number may be appended to ensure the name is unique, as normal for clones.
+
+Instead of a string for color, you can set a bunch of attributes in a dictionary.
+
+```
+const garment = erotica.createGarment("teeshirt_black", "Joanna", {color:"red", listAlias:'Tight red tee-shirt'})
+```
+
 
 ### Outfit
 
@@ -21,7 +29,7 @@ You can give an NPC a whole outfit with `erotica.createOutfit`. It wants the nam
 erotica.createOutfit('Joanna', [
     ['thong_black', 'black'],
     ['bra_black', 'black'],
-    ['dress_split', 'red'],
+    ['dress_split', {color:"red", listAlias:'Hot red dress'}],
     ['heels', 'black'],
 ])
 ```
