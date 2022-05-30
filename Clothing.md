@@ -24,8 +24,14 @@ The layers are:
 For convenience, you can use these templates, which all inherit from WEARABLE_X (or alternatively use the [wardrobe](https://github.com/BlueSkinkFiction/QuestX/wiki/Wardrobe)). Some take a parameter to allow some variation (and for a dress, you need to specify the slots).
 
 ```
+Generic
+WEARABLE_THAT_PULLS_DOWN
+WEARABLE_THAT_PULLS_UP
+WEARABLE_THAT_UNFASTENS
+
 Swimwear
 BRIEFS
+BRIEFS_M
 HALTER
 SWIMSUIT(int height up the back)
 SWIM_SHORTS(Boolean long)
@@ -36,9 +42,10 @@ Underwear
 THONG
 THONG_M (a thong design for a guy)
 BRA
+CORSET
 PANTIES
 BOXERS
-CORSET
+UNDERPANTS
 TIGHTS
 HOSE(int height) (i.e., socks and stockings)
 
@@ -57,7 +64,7 @@ BUTTONED_SHIRT(boolean cropped)
 JACKET(int length)
 SKIRT(int length)
 PANTS(string short name)
-DRESS(slots)
+DRESS(array slots, boolean overhead)
 JUMPSUIT(boolean cleaveageHidden)
 
 Other
