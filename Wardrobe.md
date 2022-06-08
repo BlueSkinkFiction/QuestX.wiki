@@ -99,6 +99,7 @@ teeshirt_black
 teeshirt_black_with_logo
 teeshirt_slut_black
 teeshirt_ripped
+pullover_shirt_black
 croptop_black
 vesttop_black
 blouse_black
