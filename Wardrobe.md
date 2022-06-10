@@ -85,6 +85,8 @@ thong_loveheart
 panties_black
 briefs_black
 boxers_black
+thong_black_m
+thong_black_m_huge
 bra_black
 sports_bra
 thick_tights_black
