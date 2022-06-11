@@ -10,7 +10,9 @@ restraint
 
 insult
 
-ifPosture:
+ifNaked
+
+ifPosture
 
 ifRestraint
 
