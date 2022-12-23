@@ -63,9 +63,7 @@ Gabriel is a male angel, so not tits or pussy, but we have to "opt-in" for wings
 You can create your own bodypart, using the BODYPART template. Suppose you have aliens with a bony crest on their head:
 
 ```
-createItem("crest", BODY_PART(0, false, /crest|ridge/), {
-  notStd:true,
-});
+createBodyPart("crest", { intimateRating: 0, paired:false, regex: /crest|ridge/, notStd:true, })
 ```
 
 The `0` indicates this is a body part the alien has no taboo with people seeing or touching. The `false` indicates it is not something it has two of. The bit between the slashes is the regular expression use to match this object; each alternative is separated by a vertical bar.
@@ -73,10 +71,14 @@ The `0` indicates this is a body part the alien has no taboo with people seeing 
 Suppose the ridge is erotic; the alien has no problem with it being seen, but very much objects if strangers touch it. We can increase the number, perhaps to 4, to represent the taboo on touching, and then override `getExposureRating` to return `0` when it is just about being seen.
 
 ```
-createItem("crest", BODY_PART(3, false, /crest|ridge/), {
+createBodyPart("crest", {
+  intimateRating: 0,
+  paired:false,
+  regex: /crest|ridge/,
   notStd:true,
   getExposureRating:function(char) { return 0; },
-});
+})
 ```
+
 
 There are other options too, but it gets complicated...
