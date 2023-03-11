@@ -16,6 +16,8 @@ createItem("me", ACTOR(true, true), {
 
 A Boolean, `isFemale`, determines gender and is set when the template is called. It is used by some internal functions, but these can be overridden for unconventional genders. Generally you are better off checking if the character has the relevant body part rather than using this.
 
+You can change this during play, so you could create the player character as male, but allow the player to choose sex as the game starts.
+
 
 ### Bodyparts
 
