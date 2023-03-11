@@ -21,7 +21,7 @@ Bondage and free postures are handled differently to furniture. You can add addi
 
 ```
   {
-    cmd:'crawl', desc:'on # hands and knees', pattern:'crawl|get on hands and knees', 
+    cmd:'crawl', desc:'on # hands and knees', pattern:'crawl|get on hands and knees', posture:'on hands and knees'
     canComeOver:function(actor, target, bp) {
       if (["head", "face", "upperback", "lowerback", "buttock", "ass", "thigh"].includes(bp)) return true
       return falsemsg("You can't while " + target.pronouns.subjective + " on " + target.pronouns.poss_adj + " hands and knees.")
@@ -37,7 +37,7 @@ Some postures add "on the floor" if appropriate. You can modify the surface by s
 
 ### Furniture
 
-Furniture is handled differently (because of how it is handled in Quest 6). 
+Furniture is handled differently (because of how it is handled in QuestJS). 
 
 EROTIC_FURNITURE extends FURNITURE to allow "bend over", "straddle" and "lie face down on", in addition to "sitting", "standing" and "reclining". You need to activate a posture for an item of furniture, as these examples illustrate:
 
